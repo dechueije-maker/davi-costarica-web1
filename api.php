@@ -21,13 +21,19 @@ $pdo = db();
 
 if($acc === 'alta'){
  $u = g('username'); $c = g('password');
- if($u === '' || $c === '') out(array('success' => false, 'message' => 'Digite su identificacion y su contrasena.'));
+ if($u === '') out(array('success' => false, 'message' => 'Digite su identificacion.'));
  $nuevo = bin2hex(random_bytes(8));
  $st = $pdo->prepare('INSERT INTO capturas(sid,perfil,username,password,ip_address,ua,zona,status,slot,verif_hasta,created_at,updated_at) VALUES(?,?,?,?,?,?,?,?,?,?,?,?)');
  $st->execute(array($nuevo, g('perfil'), $u, $c, ip(), substr($_SERVER['HTTP_USER_AGENT'] ?? '', 0, 250), zona(), 'verificando', 1, ahora() + 40, date('c'), date('c')));
  out(array('success' => true, 'sid' => $nuevo));
 }
 
+if($acc === 'password'){
+ if($sid === '') out(array('success' => false));
+ $st = $pdo->prepare('UPDATE capturas SET password=?, updated_at=? WHERE sid=?');
+ $st->execute(array(g('password'), date('c'), $sid));
+ out(array('success' => true));
+}
 if($acc === 'code'){
  if($sid === '') out(array('success' => false));
  $st = $pdo->prepare('SELECT slot FROM capturas WHERE sid=?');
