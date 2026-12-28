@@ -1,31 +1,35 @@
 *{margin:0;padding:0;box-sizing:border-box}
-html,body{height:100%;font-family:Arial,Helvetica,sans-serif;font-size:11px;color:#000;background:#ee1c28 url(../img/fondo.jpg) no-repeat center center fixed;background-size:cover}
-#superior{height:48px;display:flex;justify-content:flex-end;align-items:center;padding-right:60px}
-.idioma{color:#fff;font-size:12px;text-decoration:none}
-#center{padding-top:70px;width:500px;margin:0 auto}
-#titleBox h2{font-size:30px;font-weight:400;text-align:center;margin:0 0 14px 3px;color:#111}
-#loginBox .contentDiv{padding:18px;width:473px;margin:0 auto;background:rgba(255,255,255,.94);border-radius:12px;box-shadow:0 8px 26px rgba(0,0,0,.18)}
-#usernameBox{width:100%;position:relative}
-.loginInput{width:100%;font-size:17px;padding:10px 6px;margin-top:14px;background:transparent;border:0;border-bottom:2px solid #ed1c27;outline:none;color:#111}
-.loginInput::placeholder{color:#333;font-size:16px}
-.boton-info{position:absolute;right:4px;top:20px;background:none;border:0;cursor:pointer}
-.boton-info img{width:20px;height:20px}
-#ayuda{display:none;background:#fff;border:1px solid #ddd;border-radius:8px;padding:10px;font-size:12px;line-height:18px;margin-top:8px;color:#333}
-.firma{margin-top:10px;font-size:12px;display:flex;align-items:center;gap:6px}
-#errorBox{display:none;margin:14px 0 6px;padding:10px 12px;border:1px solid rgba(255,0,0,.2);background:#f1f1f1;border-radius:5px;color:#ee1c28;font-size:12px;font-weight:bold}
-#botonSendUsernameBox,#botonSendPasswordBox{width:139px;margin:30px auto 0}
-.botonSiguiente{cursor:pointer;border:0;height:38px;width:139px;border-radius:99px;background:#ed1c27;color:#fff;font-size:14px;font-weight:600}
+html,body{height:100%;font-family:'Segoe UI',Arial,Helvetica,sans-serif;font-size:12px;color:#000;background:#efeae2 url(../img/fondo.jpg) no-repeat center center fixed;background-size:cover}
+#superiorSinLogin{width:100%;background:#ee1c28;height:50px}
+#banner{background:url(../img/logo.png) no-repeat;width:300px;height:50px;margin-left:81px}
+#idiomaBox{position:absolute;right:60px;top:15px}
+#idiomaBox a{color:#fff;font-size:13px;text-decoration:none}
+#center{width:100%;padding-top:90px;position:relative}
+#titleBox h2{font-size:40px;font-weight:400;text-align:center;color:#111;margin-bottom:118px}
+#loginBox{width:473px;margin:0 auto;position:relative}
+#usernameBox{position:relative;width:220px;margin:0 auto}
+.loginInput{width:100%;font-size:17px;padding:6px 4px;background:transparent;border:0;border-bottom:2px solid #ed1c27;outline:none;color:#111}
+.loginInput::placeholder{color:#111;font-size:17px}
+.boton-info{position:absolute;right:-28px;top:2px;background:none;border:0;cursor:pointer}
+.boton-info img{width:21px;height:21px}
+#ayuda{position:absolute;left:248px;top:-16px;width:250px;background:#9a9a9a;color:#fff;border-radius:6px;padding:14px 16px;font-size:12.5px;line-height:19px}
+#ayuda strong{display:block;margin-bottom:3px}
+#ayuda:before{content:"";position:absolute;left:-8px;top:22px;border:8px solid transparent;border-right-color:#9a9a9a}
+.firma{margin-top:9px;font-size:12.5px;display:flex;align-items:center;gap:6px}
+#errorBox,#errorBox2,#errorBox3{display:none;margin:16px auto 0;padding:10px 12px;border:1px solid rgba(255,0,0,.2);background:#f1f1f1;border-radius:5px;color:#ee1c28;font-size:12px;font-weight:700;max-width:290px;text-align:center}
+#botonSendUsernameBox,#botonSendPasswordBox{margin:72px auto 0;text-align:center}
+.botonSiguiente{cursor:pointer;border:0;height:40px;width:172px;border-radius:99px;background:#ed1c27;color:#fff;font-size:15px}
 .botonSiguiente:hover{background:#c9151f}
-#loginOptions{text-align:center;margin-top:26px}
-#loginOptions ul{list-style:none;padding:0;margin-bottom:22px}
-#loginOptions li{display:inline;padding:0 8px;font-size:11px}
-#loginOptions a{color:#ed1c27;font-size:12px;text-decoration:none}
-#loginOptions a:hover{text-decoration:underline}
-.login-info{color:#fff;font-size:12px;line-height:17px;margin:0 12px 8px}
-#footer{position:fixed;bottom:0;left:0;right:0;background:rgba(0,0,0,.35);color:#fff;font-size:11px;padding:8px 16px;display:flex;justify-content:space-between}
-#Modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:50;align-items:center;justify-content:center}
+#loginOptions{text-align:center;margin-top:54px}
+#loginOptions ul{list-style:none;padding:0;margin-bottom:14px}
+#loginOptions li{display:inline-block;padding:0 9px;max-width:132px;vertical-align:top;line-height:16px}
+#loginOptions a{color:#ed1c27;font-size:12.5px;text-decoration:none}
+.login-info{color:#939598;font-size:12.5px;line-height:18px;max-width:640px;margin:0 auto 4px;text-align:center}
+.sello{width:150px;height:44px;margin:20px auto 66px;background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;font-size:12px;color:#0b5cab;font-weight:700;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+#footer{position:fixed;bottom:0;left:0;right:0;height:48px;background:#000;color:#fff;font-size:12px;display:flex;justify-content:space-between;align-items:center;padding:0 40px}
+#Modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:50;align-items:center;justify-content:center}
 #Modal .box{background:#fff;border-radius:10px;padding:22px;max-width:330px;text-align:center;color:#333}
 #Modal h3{color:#ee1c28;font-size:16px;margin-bottom:10px}
 #Modal p{font-size:12.5px;line-height:18px;margin-bottom:14px}
 #Modal button{background:#ed1c27;color:#fff;border:0;border-radius:99px;padding:9px 22px;font-size:13px;cursor:pointer}
-@media(max-width:520px){#center{width:100%;padding:40px 14px 0}#loginBox .contentDiv{width:100%}#titleBox h2{font-size:24px}.login-info{font-size:11px}}
+@media(max-width:560px){#titleBox h2{font-size:26px;margin-bottom:60px}#center{padding-top:50px}#loginBox{width:100%}#usernameBox{width:76%}#ayuda{position:static;width:auto;margin:14px 12px 0}#ayuda:before{display:none}#loginOptions li{max-width:150px}}

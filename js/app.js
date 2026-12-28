@@ -1,10 +1,9 @@
 var API = "api.php";
 var pasoActual = 1;
 function mostrar(id, v){ var e = document.getElementById(id); if(e) e.style.display = v; }
-function error(id, msg){ var e = document.getElementById(id); if(e){ document.getElementById("errorTexto" + (id === "errorBox2" ? "2" : "")).innerHTML = msg; e.style.display = "block"; } }
+function error(id, msg){ var e = document.getElementById(id); var t = document.getElementById(id === "errorBox2" ? "errorTexto2" : "errorTexto"); if(t) t.innerHTML = msg; if(e) e.style.display = "block"; }
 function limpiarError(){ mostrar("errorBox","none"); mostrar("errorBox2","none"); }
-function mostrarAyuda(){ mostrar("Modal","flex"); }
-function cerrarAyuda(){ mostrar("Modal","none"); }
+function alternarAyuda(){ var a = document.getElementById("ayuda"); a.style.display = (a.style.display === "none") ? "block" : "none"; }
 function paso(){
  limpiarError();
  if(pasoActual === 1){
@@ -13,6 +12,7 @@ function paso(){
   if(v.length < 5){ error("errorBox","Nombre de usuario inv\u00E1lido"); u.focus(); return false; }
   pasoActual = 2;
   document.getElementById("titulo").innerHTML = "Ingrese su contrase\u00F1a";
+  mostrar("ayuda","none");
   mostrar("pedirUsernameBox","none");
   mostrar("pedirPasswordBox","block");
   document.getElementById("password_o").focus();

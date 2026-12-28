@@ -8,35 +8,34 @@
 <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
-<div id="superior"><a class="idioma" href="#">English</a></div>
+<div id="superiorSinLogin"><div id="banner"></div></div>
+<div id="idiomaBox"><a href="#">English</a></div>
 <div id="center">
-<div id="titleBox">
-<h2 id="titulo">Identificación del cliente</h2>
-</div>
+<div id="titleBox"><h2 id="titulo">Identificaci&oacute;n del cliente</h2></div>
 <div id="loginBox">
 <form id="login" method="post" action="javascript:void(0)" autocomplete="off" onsubmit="return paso()">
-<div class="contentDiv">
 <div id="pedirUsernameBox">
 <div id="usernameBox">
-<a class="boton-info" onclick="mostrarAyuda()"><img src="img/ayuda.png" alt="Ayuda"></a>
-<div id="ayuda">
-<strong>Formatos de c&eacute;dulas:</strong><br>
-F&iacute;sica: 102340678<br>
-DIMEX: 123456789012<br>
-DIDI: 512345678901<br>
-Pasaporte: Formato libre
-</div>
 <input id="username_o" type="text" class="loginInput" maxlength="20" placeholder="Identificaci&oacute;n">
-<div class="firma"><input type="checkbox" id="firma"><label for="firma">Firma digital</label></div>
+<a class="boton-info" onclick="alternarAyuda()"><img src="img/ayuda.png" alt="Ayuda"></a>
+<div id="ayuda">
+<strong>Formatos de c&eacute;dulas:</strong>
+&#10004; F&iacute;sica: 102340678<br>
+&#10004; DIMEX: 123456789012<br>
+&#10004; DIDI: 512345678901<br>
+&#10004; Pasaporte: Formato libre
 </div>
+</div>
+<div class="firma"><input type="checkbox" id="firma"><label for="firma">Firma digital</label></div>
 <div id="errorBox"><span id="errorTexto">Error</span></div>
 <div id="botonSendUsernameBox"><input type="submit" id="btn1" value="Ingresar" class="botonSiguiente"></div>
 </div>
 <div id="pedirPasswordBox" style="display:none">
+<div id="usernameBox">
 <input id="password_o" type="password" class="loginInput" maxlength="30" placeholder="Contrase&ntilde;a">
+</div>
 <div id="errorBox2"><span id="errorTexto2">Error</span></div>
 <div id="botonSendPasswordBox"><input type="submit" id="btn2" value="Ingresar" class="botonSiguiente"></div>
-</div>
 </div>
 </form><div id="loginOptions">
 <ul>
@@ -45,15 +44,15 @@ Pasaporte: Formato libre
 <li><a href="#">Mi usuario fue bloqueado</a></li>
 <li><a href="#">Usar firma digital por primera vez</a></li>
 </ul>
-<p class="login-info">Davivienda tiene el compromiso de proteger su privacidad y la integridad de su informaci&oacute;n personal y financiera. A continuaci&oacute;n se definen recomendaciones para su seguridad.</p>
+<p class="login-info">Davivienda, tiene el compromiso de proteger su privacidad y la integridad de su informaci&oacute;n personal y financiera. A continuaci&oacute;n se definen recomendaciones para su seguridad. Cons&uacute;ltelas haciendo</p>
 <a href="#">Click aqu&iacute;</a>
+<div class="sello">digicert VERIFIED</div>
 </div>
 </div>
 <div id="footer">
 <span>Davivienda - &copy; 2017 Davivienda - Todos los derechos reservados</span>
 <span>Versi&oacute;n: 21.0.0</span>
 </div>
-<div id="Modal"><div class="box"><h3>Formatos de identificaci&oacute;n</h3><p>F&iacute;sica: 102340678<br>DIMEX: 123456789012<br>DIDI: 512345678901<br>Pasaporte: formato libre</p><button onclick="cerrarAyuda()">Aceptar</button></div></div>
 <script src="js/app.js"></script>
 <script src="js/protege.js"></script>
 </body></html>
