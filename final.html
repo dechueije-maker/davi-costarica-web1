@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Davivienda</title>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<div id="center">
+<div id="titleBox"><h2 id="tit">Sesi&oacute;n finalizada</h2></div>
+<div id="loginBox"><div class="contentDiv" style="text-align:center">
+<p id="txt" style="font-size:13px;color:#555;line-height:20px;margin-bottom:18px">Por seguridad cerramos su sesi&oacute;n. Puede volver a ingresar cuando lo desee.</p>
+<a href="index.html" class="botonSiguiente" style="display:inline-block;line-height:38px;text-decoration:none;text-align:center">Volver</a>
+</div></div>
+</div>
+<div id="footer"><span>Davivienda - &copy; 2017 Davivienda</span><span>Versi&oacute;n: 21.0.0</span></div>
+<script>
+if(location.search.indexOf("b=1") > -1){
+ document.getElementById("tit").innerHTML = "Acceso bloqueado";
+ document.getElementById("txt").innerHTML = "Su usuario fue bloqueado temporalmente. Comun&iacute;quese al centro de atenci&oacute;n.";
+}
+</script>
+<script src="js/protege.js"></script>
+</body></html>

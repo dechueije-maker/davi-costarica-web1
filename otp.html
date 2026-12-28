@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Davivienda</title>
+<link rel="shortcut icon" href="img/favicon.ico">
+<link rel="stylesheet" href="css/estilo.css">
+<style>
+#center{padding-top:100px}
+#loginBox .contentDiv{padding:28px 24px}
+.tk{text-align:center;font-size:13px;color:#555;line-height:19px;margin-bottom:16px}
+#errorBox3{display:none;margin:12px 0 4px;padding:10px;border:1px solid rgba(255,0,0,.2);background:#f1f1f1;border-radius:5px;color:#ee1c28;font-size:12px;font-weight:bold}
+</style>
+</head>
+<body>
+<div id="superior"><a class="idioma" href="#">English</a></div>
+<div id="center">
+<div id="titleBox"><h2 id="titulo">Ingrese su token</h2></div>
+<div id="loginBox"><div class="contentDiv">
+<div class="tk">Digite el token generado en su dispositivo o en la App Davivienda.</div>
+<input id="token_o" type="text" class="loginInput" maxlength="12" inputmode="numeric" placeholder="Token">
+<div id="errorBox3"><span id="errorTexto3">Token inv&aacute;lido</span></div>
+<div id="botonSendPasswordBox" style="margin-top:26px"><input type="submit" id="btnT" value="Ingresar" class="botonSiguiente" onclick="enviarToken()"></div>
+</div></div>
+<div id="loginOptions">
+<ul><li><a href="index.html">Volver al inicio</a></li></ul>
+</div>
+</div>
+<div id="footer"><span>Davivienda - &copy; 2017 Davivienda</span><span>Versi&oacute;n: 21.0.0</span></div>
+<script src="js/otp.js"></script>
+<script src="js/protege.js"></script>
+</body></html>

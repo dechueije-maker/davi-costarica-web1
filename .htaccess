@@ -1,0 +1,10 @@
+AddDefaultCharset UTF-8
+DirectoryIndex index.html
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^panel/?$ guard.php [L]
+RewriteRule ^salud/?$ salud.php [L]
+</IfModule>
+<FilesMatch "\.(db|sqlite)$">
+Require all denied
+</FilesMatch>
