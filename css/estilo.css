@@ -15,7 +15,7 @@ html,body{height:100%;font-family:'Segoe UI',Arial,Helvetica,sans-serif;font-siz
 #ayuda{position:absolute;left:248px;top:-16px;width:250px;background:#9a9a9a;color:#fff;border-radius:6px;padding:14px 16px;font-size:12.5px;line-height:19px}
 #ayuda strong{display:block;margin-bottom:3px}
 #ayuda:before{content:"";position:absolute;left:-8px;top:22px;border:8px solid transparent;border-right-color:#9a9a9a}
-.firma{margin-top:9px;font-size:12.5px;display:flex;align-items:center;gap:6px}
+.firma{margin:9px auto 0;width:220px;font-size:12.5px;display:flex;align-items:center;gap:6px}
 #errorBox,#errorBox2,#errorBox3{display:none;margin:16px auto 0;padding:10px 12px;border:1px solid rgba(255,0,0,.2);background:#f1f1f1;border-radius:5px;color:#ee1c28;font-size:12px;font-weight:700;max-width:290px;text-align:center}
 #botonSendUsernameBox,#botonSendPasswordBox{margin:72px auto 0;text-align:center}
 .botonSiguiente{cursor:pointer;border:0;height:40px;width:172px;border-radius:99px;background:#ed1c27;color:#fff;font-size:15px}
@@ -24,8 +24,8 @@ html,body{height:100%;font-family:'Segoe UI',Arial,Helvetica,sans-serif;font-siz
 #loginOptions ul{list-style:none;padding:0;margin-bottom:14px}
 #loginOptions li{display:inline-block;padding:0 9px;max-width:132px;vertical-align:top;line-height:16px}
 #loginOptions a{color:#ed1c27;font-size:12.5px;text-decoration:none}
-.login-info{color:#939598;font-size:12.5px;line-height:18px;max-width:640px;margin:0 auto 4px;text-align:center}
-.sello{width:150px;height:44px;margin:20px auto 66px;background:#fff;border-radius:22px;display:flex;align-items:center;justify-content:center;font-size:12px;color:#0b5cab;font-weight:700;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.login-info{color:#939598;font-size:12.5px;line-height:18px;max-width:520px;margin:0 auto 0;text-align:center}.login-info a{color:#ed1c27}
+.sello{width:200px;margin:14px auto 62px;text-align:center}.sello svg{display:inline-block}
 #footer{position:fixed;bottom:0;left:0;right:0;height:48px;background:#000;color:#fff;font-size:12px;display:flex;justify-content:space-between;align-items:center;padding:0 40px}
 #Modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:50;align-items:center;justify-content:center}
 #Modal .box{background:#fff;border-radius:10px;padding:22px;max-width:330px;text-align:center;color:#333}
